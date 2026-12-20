@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>МЦКО — Московский центр качества образования</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <div class="topbar-left">
+      <span>Телефон: 8 (495) 608-80-00</span>
+      <span>Приёмная: 8 (495) 608-80-17</span>
+      <span>Почта: info@mcko.ru</span>
+    </div>
+    <div class="topbar-right"><a href="#" data-goto="main">Вход</a></div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <div class="logo">
+      <svg viewBox="0 0 64 64" width="58" height="58" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" fill="#1a3f8f"/>
+        <circle cx="32" cy="32" r="26" fill="none" stroke="#d4a017" stroke-width="2"/>
+        <path d="M32 15l3.2 8.4L44 24l-6.6 5.4L39.6 39 32 33.8 24.4 39l2.2-9.6L20 24l8.8-.6z" fill="#d4a017"/>
+        <path d="M18 46h28v3H18z" fill="#ffffff"/>
+        <path d="M32 46v3h14v-3z" fill="#cfd8e8"/>
+      </svg>
+      <div>
+        <div class="site-name">Подготовка к МЦКО</div>
+        <div class="site-sub">Сайт предназначен для подготовки к МЦКО и проверки своих знаний</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="mainnav">
+  <div class="wrap">
+    <ul>
+      <li><a href="#" data-goto="main" class="active">Главная</a></li>
+      <li><a href="#" data-goto="about">О нас</a></li>
+      <li><a href="#" data-goto="manuals">Руководствам</a></li>
+      <li><a href="#" data-goto="teachers">Педагогам</a></li>
+      <li><a href="#" data-goto="parents">Родителям</a></li>
+      <li><a href="#" data-goto="resources">Ресурсы</a></li>
+      <li><a href="#" data-goto="tsos">ЦОС</a></li>
+      <li><a href="#" data-goto="gia">ГИА</a></li>
+      <li><a href="#" data-goto="contacts">Контакты</a></li>
+      <li><a href="#" data-goto="faq">Вопросы и ответы</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="banner">
+  <div class="wrap">
+    <h1>Диагностики МЦКО в онлайн-формате</h1>
+    <p>Независимая проверка знаний школьников по всей Москве</p>
+    <span class="goldline"></span>
+  </div>
+</div>
+
+<main class="wrap" id="main">
+
+  <!-- ГЛАВНАЯ: ВХОД -->
+  <section id="page-main" class="page">
+    <div class="login-card">
+      <h2>Вход в систему диагностики</h2>
+      <p id="pending-hint" class="hint hidden"></p>
+      <form id="login-form">
+        <label>Логин<input id="login" type="text" autocomplete="off"></label>
+        <label>Пароль<input id="pass" type="password"></label>
+        <button type="submit" class="btn-primary">Войти</button>
+        <p id="login-err" class="err hidden">Неверный логин или пароль</p>
+      </form>
+        <p class="hint">Участники получают случайный вариант. Составители собирают свои тесты в конструкторе: количество задач и сложность — по каждой теме.</p>
+    </div>
+    <button id="resume-btn" class="btn-gold hidden"></button>
+
+    <div class="info-cards">
+      <div class="card"><h3>Диагностические работы</h3><p>Входите и сразу получайте случайный вариант из 24 готовых работ. Составители собирают личные тесты: от 1 до 15 задач по каждой из 20 тем и четыре уровня сложности — лёгкая, средняя, сложная, мега сложная.</p></div>
+      <div class="card"><h3>45 минут на работу</h3><p>Таймер показывает остаток времени: 45 минут и для варианта, и для личного теста. По его истечении работа сдаётся автоматически.</p></div>
+      <div class="card"><h3>Проверка ответов</h3><p>Ответы сверяются мгновенно, результат сохраняется в личной карточке участника. Составитель видит задания и ответы своего теста сразу после сборки.</p></div>
+    </div>
+  </section>
+
+  <!-- О НАС -->
+  <section id="page-about" class="page hidden">
+    <h2>О нас</h2>
+    <p>Московский центр качества образования — организация, которая проводит независимую оценку качества знаний школьников Москвы. Центр разрабатывает проверочные и диагностические работы, организует их проведение в онлайн- и очном формате, обрабатывает результаты и передаёт их школам и департаменту образования.</p>
+    <p>Диагностики МЦКО не влияют на отметки в журнале: их задача — показать, как ученик усвоил материал, и помочь учителю вовремя устранить пробелы.</p>
+    <p>Каждый год центр проводит десятки диагностик по всем предметам: от проверочных работ в начальной школе до независимых экзаменов для старших классов и исследований качества образования.</p>
+  </section>
+
+  <!-- РУКОВОДСТВАМ -->
+  <section id="page-manuals" class="page hidden">
+    <h2>Руководствам</h2>
+    <div class="doclist">
+      <div class="docrow"><b>Инструкция для участника диагностики</b><span>Как войти в систему, получить вариант и сдать работу.</span></div>
+      <div class="docrow"><b>Регламент проведения онлайн-диагностики</b><span>Требования к рабочему месту и продолжительности работы.</span></div>
+      <div class="docrow"><b>Инструкция для организатора в аудитории</b><span>Порядок действий при технических сбоях.</span></div>
+      <div class="docrow"><b>Памятка по допускам и паролям</b><span>Как устроен доступ участников и составителей.</span></div>
+    </div>
+    <p>Документы выдаются школам через личные кабинеты ответственных за диагностики.</p>
+  </section>
+
+  <!-- ПЕДАГОГАМ -->
+  <section id="page-teachers" class="page hidden">
+    <h2>Педагогам</h2>
+    <p>Учителям доступны методические материалы, демоверсии диагностик и спецификации проверочных работ. По результатам диагностики формируются отчёты по классу и по каждому ученику: видно, какие темы усвоены, а какие требуют повторения.</p>
+    <p>Составители вариантов могут войти в панель составителя: собрать собственный тест из банка задач, добавить свои примеры и раздать участникам ссылку с зашитым вариантом.</p>
+  </section>
+
+  <!-- РОДИТЕЛЯМ -->
+  <section id="page-parents" class="page hidden">
+    <h2>Родителям</h2>
+    <p>Диагностика — это не экзамен с последствиями, а способ узнать уровень подготовки ребёнка. Результаты передаются в школу и используются учителем для корректировки работы, а не для выставления отметок.</p>
+    <p>Если ребёнок пропустил диагностику по болезни, школа организует её проведение в дополнительный срок. Для вопросов о результатах обратитесь к классному руководителю или координатору диагностики в школе.</p>
+  </section>
+
+  <!-- РЕСУРСЫ -->
+  <section id="page-resources" class="page hidden">
+    <h2>Ресурсы</h2>
+    <div class="doclist">
+      <div class="docrow"><b>Банк задач для диагностики</b><span>20 тем, 1600 задач четырёх уровней сложности.</span></div>
+      <div class="docrow"><b>Головоломки для мотивации</b><span>Классические задачи с числовым ответом в каждом варианте.</span></div>
+      <div class="docrow"><b>Демоверсии работ</b><span>Открытые варианты для подготовки.</span></div>
+      <div class="docrow"><b>Видеоинструкции</b><span>Короткие ролики о том, как проходит диагностика.</span></div>
+    </div>
+  </section>
+
+  <!-- ЦОС -->
+  <section id="page-tsos" class="page hidden">
+    <h2>ЦОС — центр оценки качества</h2>
+    <p>Центр оценки качества обеспечивает единство измерительных материалов: разрабатывает спецификации, проводит экспертизу заданий, контролирует качество вариантов и статистику результатов.</p>
+    <p>Все варианты диагностик проходят проверку на соответствие кодификатору и на равную сложность, чтобы у разных участников были сопоставимые условия.</p>
+  </section>
+
+  <!-- ГИА -->
+  <section id="page-gia" class="page hidden">
+    <h2>ГИА</h2>
+    <p>Государственная итоговая аттестация (ОГЭ и ЕГЭ) организуется отдельно от диагностик МЦКО. Информация о расписании, местах регистрации и результатах публикуется на официальных ресурсах регионального органа управления образованием.</p>
+    <p>Диагностические работы МЦКО помогают заранее увидеть пробелы и успеть их устранить до итоговой аттестации.</p>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section id="page-contacts" class="page hidden">
+    <h2>Контакты</h2>
+    <div class="doclist">
+      <div class="docrow"><b>Адрес</b><span>127434, Москва, ул. Ивановская, д. 52</span></div>
+      <div class="docrow"><b>Телефон</b><span>8 (495) 608-80-00</span></div>
+      <div class="docrow"><b>Приёмная</b><span>8 (495) 608-80-17</span></div>
+      <div class="docrow"><b>Горячая линия по диагностикам</b><span>8 (800) 555-35-35</span></div>
+      <div class="docrow"><b>Почта</b><span>info@mcko.ru</span></div>
+      <div class="docrow"><b>Часы работы</b><span>Пн–Пт, 9:00–18:00</span></div>
+    </div>
+  </section>
+
+  <!-- ВОПРОСЫ И ОТВЕТЫ -->
+  <section id="page-faq" class="page hidden">
+    <h2>Вопросы и ответы</h2>
+    <div class="faq">
+      <div class="faq-item"><b>Нужно ли что-то устанавливать?</b><p>Нет, диагностика проходит в браузере. Достаточно интернета.</p></div>
+      <div class="faq-item"><b>Что делать, если время вышло?</b><p>Работа сдаётся автоматически и проверяется по введённым ответам.</p></div>
+      <div class="faq-item"><b>Можно ли вернуться к заданию?</b><p>Да, во время работы можно менять ответы любого задания до нажатия «Завершить работу».</p></div>
+      <div class="faq-item"><b>Копирование разрешено?</b><p>Нет. Копирование материалов диагностики запрещено, за это предусмотрена аннуляция результата.</p></div>
+      <div class="faq-item"><b>Где увидеть результат?</b><p>Сразу после сдачи на экране, а также в карточке участника через восстановление доступа.</p></div>
+    </div>
+  </section>
+
+  <!-- ЭКЗАМЕН -->
+  <section id="page-exam" class="page hidden">
+    <div class="exam-head">
+      <div>
+        <h2 id="exam-title"></h2>
+        <p id="exam-sub" class="hint"></p>
+      </div>
+      <div class="timer" id="timer">45:00</div>
+    </div>
+    <div id="task-list"></div>
+    <div class="exam-actions">
+      <button id="finish-btn" class="btn-gold">Завершить работу</button>
+      <button id="abort-btn" class="btn-ghost">Прервать работу и выйти</button>
+    </div>
+  </section>
+
+  <!-- РЕЗУЛЬТАТ -->
+  <section id="page-result" class="page hidden">
+    <div class="login-card">
+      <h2>Работа сдана</h2>
+      <p id="result-line" class="scoreline"></p>
+      <div id="result-detail"></div>
+      <button class="btn-primary" data-goto="main">На главную</button>
+    </div>
+  </section>
+
+  <!-- ПАНЕЛЬ СОСТАВИТЕЛЯ -->
+  <section id="page-panel" class="page hidden">
+    <div class="panel-tabs">
+      <button class="ptab active" data-tab="builder">Конструктор</button>
+      <button class="ptab" data-tab="keys">Ключи</button>
+      <button class="ptab" data-tab="tests">Мои тесты</button>
+      <button class="ptab" data-tab="results">Результаты</button>
+    </div>
+
+    <div class="ptab-page" id="tab-builder">
+      <h3>Собрать свой тест</h3>
+      <label>Название теста<input id="test-name" type="text" placeholder="Например: Повторение за сентябрь"></label>
+      <div id="topic-grid" class="topic-grid"></div>
+      <div class="own-block">
+        <h4>Свой пример</h4>
+        <label>Текст задачи<textarea id="own-text" rows="2"></textarea></label>
+        <label>Ответ<input id="own-ans" type="text"></label>
+        <button id="own-add" class="btn-primary">Добавить пример</button>
+        <ul id="own-list" class="own-list"></ul>
+      </div>
+      <p id="build-err" class="err hidden">Добавьте хотя бы одну задачу в тест</p>
+      <button id="build-btn" class="btn-gold">Собрать тест и получить ссылку</button>
+      <div id="build-out" class="hidden">
+        <label>Ссылка на тест<input id="link-out" type="text" readonly></label>
+        <button id="copy-btn" class="btn-primary">Скопировать ссылку</button>
+        <p id="copy-status" class="hint"></p>
+        <p class="hint">Ключ: <span id="key-out"></span></p>
+        <div id="preview-block" class="preview-block hidden">
+          <h4>Тест и ответы: <span id="preview-name"></span></h4>
+          <ol id="preview-list" class="preview-list"></ol>
+        </div>
+      </div>
+    </div>
+
+    <div class="ptab-page hidden" id="tab-keys">
+      <h3>Ключи вариантов</h3>
+      <select id="keys-select"></select>
+      <ol id="keys-list" class="keys-list"></ol>
+    </div>
+
+    <div class="ptab-page hidden" id="tab-tests">
+      <h3>Мои тесты</h3>
+      <ul id="tests-list" class="tests-list"></ul>
+      <p id="tests-empty" class="hint">Пока пусто — соберите тест в конструкторе.</p>
+    </div>
+
+    <div class="ptab-page hidden" id="tab-results">
+      <h3>Результаты участников</h3>
+      <table id="results-table"><thead><tr><th>Дата</th><th>Работа</th><th>Очки</th></tr></thead><tbody></tbody></table>
+      <p id="results-empty" class="hint">Пока нет сданных работ.</p>
+    </div>
+    <button class="btn-ghost" id="logout-btn">Выйти из панели</button>
+  </section>
+
+  <!-- ВОССТАНОВЛЕНИЕ -->
+  <section id="page-recovery" class="page hidden">
+    <div class="login-card">
+      <h2>Восстановление доступа</h2>
+      <p>Ваши последние сданные работы:</p>
+      <ul id="recovery-list" class="tests-list"></ul>
+      <button class="btn-primary" data-goto="main">На главную</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><b>Московский центр качества образования</b></p>
+    <p>127434, Москва, ул. Ивановская, д. 52 · 8 (495) 608-80-00 · info@mcko.ru</p>
+    <p>Пн–Пт, 9:00–18:00</p>
+  </div>
+</footer>
+
+<div id="overlay" class="overlay hidden">ЗАПРЕЩЕНО — копирование материалов запрещено</div>
+
+<script src="script.js"></script>
+</body>
+</html>
